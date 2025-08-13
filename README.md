@@ -6,7 +6,7 @@ Binary classification of insurance claim likelihood using a simple ANN in PyTorc
 ```
 .
 ├─ data/
-│  └─ customer_claim_data.csv   # place your CSV here
+│  └─ customer_claim_data.csv   
 ├─ model.py                     # SimpleANN architecture
 ├─ preprocess.py                # split + scale + save scaler.pkl
 ├─ train.py                     # training loop, metrics, save model.pth
@@ -216,4 +216,3 @@ python train.py
 .venv\Scripts\python -m uvicorn app:app --host 127.0.0.1 --port 8000
 ```
 
-Tooling note: This implementation uses PyTorch (as permitted by the assignment steps allowing Keras or PyTorch). If your rubric strictly requires TensorFlow/Keras, the same architecture and logic can be ported to Keras with identical inputs/outputs. I can provide a Keras version upon request.
